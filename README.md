@@ -93,6 +93,12 @@ Technical development of a digital platform for a Maths and Chemistry coaching i
 
 Focuses on web architecture, backend functionality, APIs, dynamic interfaces, and deployment.
 
+### 08. TraceGuard
+
+**Software Engineering · Cybersecurity · Python Development**
+
+A Python-based, privacy-focused document leak attribution tool that uses recipient-specific whitespace fingerprinting to generate uniquely identifiable document copies and investigate potential sources of confidential text leaks through fully local, offline processing.
+
 ---
 
 ## Technology
